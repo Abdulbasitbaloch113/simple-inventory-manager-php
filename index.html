@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Management - Add Product</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card animate-fade-in">
+      <h1>Add New Inventory Item</h1>
+      <p class="subtitle">Enter the details below to add a product to the stock system.</p>
+      
+      <form action="save.php" method="post" class="form-box">
+        <div class="input-group">
+          <input type="text" name="product" placeholder="Product Name" required>
+        </div>
+        <div class="input-group">
+          <input type="date" name="date" required>
+        </div>
+        <div class="input-group">
+          <input type="text" name="model" placeholder="Model Number / SKU" required>
+        </div>
+        <div class="input-group">
+          <input type="number" step="0.01" name="price" placeholder="Price ($)" required>
+        </div>
+        <div class="input-group">
+          <input type="text" name="category" placeholder="Category (e.g. Electronics)" required>
+        </div>
+        <button type="submit" class="btn-submit">Add to Inventory</button>
+      </form>
+
+      <div class="nav-link">
+        <a href="view.php" class="link-secondary">📦 View Inventory Dashboard</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
